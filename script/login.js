@@ -15,7 +15,7 @@ console.log(digitalBtn)
 if(inputBtn=="01858642997" && digitalBtn=='9029'){
     alert('Login Successful!!!!')
 
-    window.location.assign("/indexhome.html")
+    window.location.assign("indexhome.html");
 }
 else{
     alert('Login Failed!!!')
